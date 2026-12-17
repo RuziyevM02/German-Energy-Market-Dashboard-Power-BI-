@@ -2,7 +2,8 @@
 
 An interactive Power BI report on German electricity prices, generation and grid load, built from hourly data from 15 December 2024 to 15 December 2026.
 
-![Dashboard screenshot](screenshot.png)
+<img width="1280" height="720" alt="photo_2026-12-17_15-00-57" src="https://github.com/user-attachments/assets/54b166e9-02fc-4a16-bdc1-6a6c61af1a56" />
+
 
 ## What the dashboard shows
 
